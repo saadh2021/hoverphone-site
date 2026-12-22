@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark light">
+<title>Hover Phone: Screen Mirroring &amp; Control</title>
+<meta name="description" content="Hover Phone mirrors your Android phone in your Meta Quest headset, in a window you can place anywhere, and lets you control it from there. Free phone app on Google Play.">
+<link rel="icon" href="icon.png">
+<style>
+  :root {
+    --bg: #0f0e0d; --text: #f3ede6; --muted: #b3a99d; --line: #3a342e; --accent: #e9b978; --panel: #191715;
+    --button-text: #1b1916;
+  }
+  @media (prefers-color-scheme: light) {
+    :root { --bg: #faf8f5; --text: #1b1916; --muted: #5d554c; --line: #ddd6cc; --accent: #9a6420; --panel: #f1ece5; --button-text: #ffffff; }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--text);
+    font: 17px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  }
+  main { max-width: 860px; margin: 0 auto; padding: 40px 20px 64px; }
+  header { display: flex; align-items: center; gap: 16px; margin-bottom: 28px; }
+  header img { width: 64px; height: 64px; border-radius: 14px; }
+  header span { font-size: 1.35rem; font-weight: 700; }
+  h1 { font-size: 2.4rem; line-height: 1.15; margin: 0 0 12px; }
+  h2 { font-size: 1.25rem; margin: 2.2em 0 0.4em; padding-top: 0.8em; border-top: 1px solid var(--line); }
+  p, li { margin: 0.6em 0; }
+  ul, ol { padding-left: 1.3em; }
+  a { color: var(--accent); }
+  .lead { font-size: 1.15rem; color: var(--muted); margin: 0 0 1.4em; max-width: 40em; }
+  .get { display: flex; flex-wrap: wrap; gap: 14px; align-items: center; margin: 0 0 2em; }
+  .button {
+    display: inline-block; background: var(--accent); color: var(--button-text); font-weight: 700;
+    text-decoration: none; padding: 14px 22px; border-radius: 14px;
+  }
+  .note { color: var(--muted); margin: 0; }
+  .shot { width: 100%; height: auto; display: block; border-radius: 14px; border: 1px solid var(--line); }
+  .panel { background: var(--panel); border: 1px solid var(--line); border-radius: 14px; padding: 16px 20px; }
+  .panel p { margin: 0.4em 0; }
+  footer { margin-top: 3em; color: var(--muted); font-size: 0.95rem; }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <img src="icon.png" alt="" width="64" height="64">
+    <span>Hover Phone</span>
+  </header>
+
+  <h1>Your phone, right in front of you.</h1>
+  <p class="lead">Hover Phone mirrors your Android phone in your Meta Quest headset, in a window you can place anywhere. Answer messages, check an app or look something up without taking off your headset.</p>
+
+  <div class="get">
+    <a class="button" href="https://play.google.com/store/apps/details?id=com.orderecm.hoverphone.phone">Get the free phone app on Google Play</a>
+    <p class="note">For the headset, find Hover Phone in the Meta Horizon Store.</p>
+  </div>
+
+  <img class="shot" src="screen.png" width="2560" height="1440" alt="A phone's message thread shown in a window in the headset, with a reply being typed from the headset.">
+
+  <h2>What you can do</h2>
+  <ul>
+    <li><strong>Mirror</strong> your phone's screen, smooth and sharp, up to 1080p at 60 frames a second.</li>
+    <li><strong>Control</strong> your phone from the headset: pinch to tap, pinch and drag to scroll, pinch and hold for a long press, with Back, Home and Recents beside the window.</li>
+    <li><strong>Type</strong> into any text field on your phone with the headset keyboard.</li>
+    <li><strong>Hear</strong> your phone's sound in the headset, in step with the picture.</li>
+    <li><strong>See notifications</strong> as small pop-ups in the headset, with an option to hide message text.</li>
+  </ul>
+
+  <h2>How it works</h2>
+  <ol>
+    <li>Install Hover Phone in your headset and on your Android phone.</li>
+    <li>Open both on the same Wi-Fi.</li>
+    <li>In the phone app, tap your headset's name and allow screen sharing.</li>
+    <li>Select Accept in the headset. After that they connect by themselves.</li>
+  </ol>
+  <p>Control, phone sound and notifications are optional. Each is explained in the phone app before Android asks, and each can be turned off at any time.</p>
+
+  <h2>Private by design</h2>
+  <div class="panel">
+    <p>Your screen, sound and notifications go straight from your phone to your own headset over your Wi-Fi, encrypted. Nothing is recorded, stored or uploaded.</p>
+    <p>There is no account, no advertising and no analytics. Read the <a href="https://saadh2021.github.io/hoverphone-privacy/">privacy policy</a>.</p>
+  </div>
+
+  <h2>Good to know</h2>
+  <ul>
+    <li>Needs a Meta Quest headset and an Android phone with Android 11 or later.</li>
+    <li>Both must be on the same Wi-Fi network. Guest networks keep devices apart, so they don't work.</li>
+    <li>Some apps, such as banking and streaming apps, don't allow their screen or sound to be shared.</li>
+  </ul>
+
+  <h2>Help</h2>
+  <p>The phone app's Help page covers battery saver, a headset that isn't listed and the other common fixes. For anything else, write to <a href="mailto:support@orderecm.com">support@orderecm.com</a>.</p>
+
+  <footer>
+    <p>Hover Phone is made by OrderECM LTD, a company based in the United Kingdom.</p>
+    <p>Meta and Meta Quest are trademarks of Meta Platforms, Inc. Android and Google Play are trademarks of Google LLC. Hover Phone is not affiliated with or endorsed by either company.</p>
+  </footer>
+</main>
+</body>
+</html>
